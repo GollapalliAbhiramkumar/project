@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APS Bank | Home Loan</title>
+  <link rel="stylesheet" href="homeloan.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+ 
+  <header class="navbar">
+    <h2>APS<span>Bank</span></h2>
+    <ul>
+       
+       <li><a href="exp.html">Home</a></li>
+        <li><a href="homeloan.html">Home Loan</a></li>
+        <li><a href="bikeloan.html">Bike Loan</a></li>
+        <li><a href="agricultureloan.html">Agriculture Loan</a></li>
+        <li><a href="educationloan.html">Education Loan</a></li>
+        <li><a href="goldloan.html">Gold Loan</a></li>
+       
+    </ul>
+  </header>
+
+  
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Turn Your Dream Home into Reality</h1>
+      <p>With APS Bank Home Loans, get low-interest rates, easy EMIs, and flexible tenure options to suit your needs.</p>
+      <a href="#apply" class="btn-primary">Apply Now</a>
+    </div>
+    <div class="hero-img">
+      <img src="./images/homeloan1.jpg" alt="Home Loan">
+    </div>
+  </section>
+
+ 
+  <section class="benefits">
+    <h2>Why Choose APS Home Loan?</h2>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <h3>🏠 Up to 90% Financing</h3>
+        <p>Own your dream home with high-value financing and minimal down payment.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>📄 Quick & Easy Process</h3>
+        <p>Simple documentation and quick approval to save your time.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>💸 Low Interest Rates</h3>
+        <p>Attractive interest rates with flexible repayment plans.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>🕒 Long Tenure</h3>
+        <p>Repay comfortably with tenure options up to 20 years.</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="emi" id="emi">
+  <h2>Calculate Your Home Loan EMI :</h2>
+
+  <form class="emi-box" action="#" method="post" enctype="multipart/form-data">
+    
+    <div>
+      <label>PAN Card Number :</label><br>
+      <input type="text" name="pan" placeholder="PAN Card Number" required>
+    </div>
+
+    <div>
+      <label>Aadhaar Card Number :</label><br>
+      <input type="text" name="aadhaar" placeholder="Aadhaar Card Number" required>
+    </div>
+
+    <div>
+      <label>Upload Identity Proof :</label><br>
+      <input type="file" name="identity_proof" accept="image/*,application/pdf" required>
+    </div>
+
+    <div>
+      <label>Upload Address Proof :</label><br>
+      <input type="file" name="address_proof" accept="image/*,application/pdf" required>
+    </div>
+
+    <div>
+      <label>Upload Income Proof (Salary Slip / ITR) :</label><br>
+      <input type="file" name="income_proof" accept="image/*,application/pdf" required>
+    </div>
+
+    <div>
+      <label>Upload Property Documents :</label><br>
+      <input type="file" name="property_docs" accept="image/*,application/pdf" required>
+    </div>
+
+    <div>
+      <label>Upload Bank Statements (Last 6 Months) :</label><br>
+      <input type="file" name="bank_statement" accept="image/*,application/pdf" required>
+    </div>
+
+    <br>
+    <button type="submit">Submit Details</button>
+
+    <p id="result"></p>
+  </form>
+</section>
+
+
+  
+  <section class="apply" id="apply">
+    <h2>Ready to Apply?</h2>
+    <p>Get one step closer to your dream home. Fill in the form and our team will contact you soon.</p>
+    <br>
+    <br>
+    <a href="#" class="btn-primary">Start Application</a>
+  </section>
+
+  
+  <footer>
+    <p>© 2025 APS Bank | Empowering Your Financial Journey</p>
+  </footer>
+
+  <script src="homeloan.js"></script>
+</body>
+</html>

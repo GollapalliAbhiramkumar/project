@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APS Bank | Bike Loan</title>
+  <link rel="stylesheet" href="bikeloan.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h2>APS<span>Bank</span></h2>
+    <ul>
+         <li><a href="exp.html">Home</a></li>
+      <li><a href="homeloan.html">Home Loans</a></li>
+      <li><a href="bikeloan.html">Bike Loan</a></li>
+      <li><a href="agricultureloan.html" class="active">Agriculture Loan</a></li>
+      <li><a href="educationloan.html">Education Loan</a></li>
+      <li><a href="goldloan.html">Gold Loan</a></li>
+        
+    </ul>
+  </header>
+
+ 
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Make Your Dream Ride Happen</h1>
+      <p>At APS Bank, we make your bike dreams a reality with low-interest loans and easy steps to approval.</p>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.pexels.com/photos/6664947/pexels-photo-6664947.jpeg?_gl=1*pomshc*_ga*NzU0NzI3MTIzLjE3NTcyMTcwMjI.*_ga_8JE65Q40S6*czE3NjYyMDQ3ODckbzIkZzEkdDE3NjYyMDQ4OTUkajU5JGwwJGgwg" alt="Bike Loan">
+    </div>
+  </section>
+
+
+  <section class="benefits">
+    <h2>Why Choose Our Bike Loan?</h2>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <h3>🏍 Up to 95% Financing</h3>
+        <p>Finance your dream bike with minimum down payment and easy EMIs.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>⚡ Fast Loan Approval</h3>
+        <p>Quick processing and instant approval with minimal documents.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>💰 Affordable Interest</h3>
+        <p>Get competitive interest rates designed for your comfort.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>📄 Hassle-Free Process</h3>
+        <p>Simple application and fast verification — no long waits!</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="apply">
+    <div class="apply-text">
+      <h2>Ready to Apply?</h2>
+      <p>Our team is here to help you own your dream bike with ease. Fill out the form below to start your journey.</p>
+      <a href="#" class="btn-apply">Apply Now</a>
+    </div>
+  </section>
+
+
+  <section class="emi">
+    <h2>Check Your Estimated EMI</h2>
+    <div class="emi-box">
+      <input type="number" id="amount" placeholder="Loan Amount (₹)">
+      <input type="number" id="years" placeholder="Tenure (Years)">
+      <button onclick="calculateEMI()">Calculate</button>
+      <p id="result"></p>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>© 2025 APS Bank | Empowering Your Financial Journey</p>
+  </footer>
+
+  <script>
+    function calculateEMI() {
+      let amt = document.getElementById("amount").value;
+      let yr = document.getElementById("years").value;
+      if (amt && yr) {
+        let emi = amt / (yr * 12);
+        document.getElementById("result").innerText = "Your Monthly EMI: ₹" + emi.toFixed(2);
+      } else {
+        document.getElementById("result").innerText = "Please fill all fields.";
+      }
+    }
+  </script>
+
+</body>
+</html>

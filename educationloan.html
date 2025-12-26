@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APS Bank Education Loan</title>
+  <link rel="stylesheet" href="educationloan.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <h1>APS Bank <span>Education Loan</span></h1>
+
+    <ul>
+        <li><a href="exp.html">Home</a></li>
+      <li><a href="homeloan.html">Home Loans</a></li>
+      <li><a href="bikeloan.html">Bike Loan</a></li>
+      <li><a href="agricultureloan.html" class="active">Agriculture Loan</a></li>
+      <li><a href="educationloan.html">Education Loan</a></li>
+      <li><a href="goldloan.html">Gold Loan</a></li>
+    </ul>
+  </div>
+  <div class="hero">
+  <img src="./images/edu.jpg.jpeg" ></img>
+</div>
+</header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Make Your Education Dreams Come True</h1>
+      <p>
+        APS Bank supports your studies with affordable education loans,
+        easy approval, and flexible repayment options.
+      </p>
+      <a href="#" class="btn">Apply Now</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Why Choose Our Education Loan?</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Low Interest Rate</h3>
+        <p>Education loans with student-friendly interest rates.</p>
+      </div>
+
+      <div class="card">
+        <h3>Easy Approval</h3>
+        <p>Simple documents and fast loan processing.</p>
+      </div>
+
+      <div class="card">
+        <h3>Flexible Repayment</h3>
+        <p>Pay after course completion with easy EMIs.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+<div class="container">
+  <section id="about">
+    <h2>About the Education Loan</h2>
+    <p>APS Bank offers a simple and affordable education loan to support your studies.</p>
+  </section>
+  <section id="apply">
+    <h3>Apply for Loan</h3>
+    <form>
+      <label>
+        Full Name
+        <input type="text" class="full" required>
+      </label>
+
+      <label>
+        Email
+        <input type="email" class="full" required>
+      </label>
+            <label>
+        Mobile Number
+        <input type="number" class="full" required>
+      </label>
+            <label>
+        Course duration(Years)
+        <input type="number" class="full" required>
+      </label>
+            <label>
+        Annual Family Income
+        <input type="number" class="full" required>
+      </label>
+            <label>
+        COllege/University Name
+        <input type="text" class="full" required>
+      </label>
+            <label>
+        Guardian/Parent Name
+        <input type="text" class="full" required>
+      </label>
+
+
+      <label>
+        Course / Program
+        <input type="text" class="full" required>
+      </label>
+
+      <label>
+        Loan Amount (₹)
+        <input type="number" class="full" required>
+      </label>
+      
+      
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</div>
+<script>
+  function calculateEMI() {
+  let loanAmount = document.getElementById("amount").value;
+  let years = document.getElementById("years").value;
+
+  let totalMonths = years * 12;
+
+  let emi = loanAmount / totalMonths;
+
+  document.getElementById("result").innerText =
+    "Monthly EMI: ₹" + emi.toFixed(2);
+}
+
+</script>
+
+<footer>
+  © 2025 APS Bank — All Rights Reserved
+</footer>
+
+</body>
+</html>

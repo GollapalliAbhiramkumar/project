@@ -66,7 +66,7 @@ body {
   height: 100vh;
   background:
     linear-gradient(rgba(30, 27, 75, 0.8), rgba(184, 182, 229, 0.7)),
-    url('../images/home.jpg.jpeg') center/cover no-repeat;
+    url('./images/home.jpg.jpeg') center/cover no-repeat;
   background-blend-mode: overlay;
   display: flex;
   flex-direction: column;
